@@ -1,0 +1,3 @@
+Observer scheme is a data model to manage references between objects in memory. The closest concept in C++ is `shared_ptr` and `weak_ptr`. Boost library also has them (in fact, standard C++ adopted them in C++11). However, since we started developing VastSpace before C++11, we have developed something similar but our own implementation.
+
+Our implementation has a feature called events. Events are similar to that of other frameworks such as Windows.
